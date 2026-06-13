@@ -1,0 +1,31 @@
+year = 2037
+focus = 0.8
+skin = 'Ore no Bluish purple cave desu(?) this is cringe pls ignore'
+shedding = True
+print (year)
+print (focus)
+print (skin)
+print (shedding)
+
+
+balance = 5000
+rate = 0.05
+balance = balance + (balance * rate)
+
+print (balance)
+
+
+transistors = 70000
+years = 20
+transistors = transistors * 2 ** (years / 2)
+
+print (transistors)
+
+num = 55
+
+print (num % 2)
+
+age = int(input("Enter your dog's age: "))
+human_age = age * 7
+
+print (human_age)
