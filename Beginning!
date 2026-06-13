@@ -1,3 +1,69 @@
 print ("Hello World!")
 print ("What is up boyyyysss???!!")
 print ("WE UP NOW!")
+
+
+print ("      1") 
+print ("    2 3")
+print ("  4 5 6")
+print ("7 8 9 10")
+
+print ("CCCCCCCC    SSSSSSSS")
+print ("CC          SS")
+print ("CC          SS")
+print ("CC          SSSSSSSS")
+print ("CC                SS")
+print ("CC                SS")
+print ("CCCCCCCC    SSSSSSSS")
+
+print ("06/04/2026")
+print ("I'm feeling abit good today ngl")
+print ("I want to switch my career. I want to matter.")
+print ("Don't stop looking back because only then you'll know how far you've come.")
+print ("💖")
+
+#fun fact, i'm learning ts for a job. wml gng.
+print ("CCCCCCCC    SSSSSSSS")
+print ("CC          SS")
+print ("CC          SS")
+print ("CC          SSSSSSSS")
+print ("CC                SS")
+print ("CC                SS")
+print ("CCCCCCCC    SSSSSSSS")
+
+name = 'Mundo'
+xp = 100
+health = 344.5
+Alive = True
+Dead = False
+print(name)
+print(xp)
+print(health)
+print(Alive)
+print(Dead)
+
+F = 48
+C = (F - 32) / 1.8
+
+print(C)
+
+mass = 91
+bmi = mass / 1.7 ** 2
+
+print(bmi)
+
+
+A = int(input('A :  '))
+B = int(input('B :  '))
+C = (A ** 2 + B ** 2) ** 0.5
+
+print(C)
+
+age = int(input('What is your age? '))
+
+print (age)
+
+Money = int(input('How much money is in your wallet? '))
+
+print (Money)
+
